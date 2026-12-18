@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>3D-визуализация помещений</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+     ХЭДЕР
+====================================================== -->
+  <header>
+    <div class="container">
+      <div class="header-inner">
+        <div class="logo">3D-<span>Rendering</span></div>
+        <nav>
+          <ul>
+            <li><a href="#about">О нас</a></li>
+            <li><a href="#portfolio">Примеры работ</a></li>
+            <li><a href="#services">Услуги</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+          </ul>
+        </nav>
+        <button class="burger" id="burger" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Мобильное меню -->
+  <div class="mob-nav" id="mobNav">
+    <a href="#about" class="mob-link">О нас</a>
+    <a href="#portfolio" class="mob-link">Примеры работ</a>
+    <a href="#services" class="mob-link">Услуги</a>
+    <a href="#contacts" class="mob-link">Контакты</a>
+  </div>
+
+  <!-- =====================================================
+     СЕКЦИЯ 1 — HERO (О нас)
+====================================================== -->
+  <section id="about">
+    <div class="hero-slides">
+      <div class="hero-slide active"></div>
+      <div class="hero-slide"></div>
+      <div class="hero-slide"></div>
+    </div>
+    <div class="container">
+      <div class="hero-body">
+        <div class="hero-text">
+          <h1>Привет! Меня зовут Мария и я<br><span>3D визуализатор.</span></h1>
+          <!-- <h1>Что такое <span>3D-визуализация</span></h1> -->
+          <p>3D-визуализация интерьера — это создание фотореалистичных трёхмерных изображений будущих помещений на
+            основе
+            чертежей и планов. Она позволяет точно увидеть расстановку мебели, освещение, отделочные материалы и
+            текстуры
+            до начала ремонта. Визуализация экономит бюджет, предотвращая ошибки в дизайне, и помогает выбрать
+            идеальный
+            стиль.</p>
+          <p>Визуализация является частью дизайн-проекта и помогает согласовать все детали с заказчиком до начала
+            закупа
+            материалов для будущего ремонта.</p>
+        </div>
+        <div class="hero-avatar">
+          <picture>
+            <source srcset="img/avatar/maria-300_300-bg.png" media="(max-width: 768px)">
+            <img src="img/avatar/maria-500_500-bg.png" alt="Мария">
+            <!-- <source srcset="img/avatar/maria-300_300-bg.png" media="(max-width: 768px)">
+            <source srcset="img/avatar/maria-500_500-bg.png" media="(max-width: 1200px)">
+            <img src="img/avatar/maria-750_750-bg.png" alt="Мария"> -->
+          </picture>
+        </div>
+      </div>
+    </div>
+    <div class="hero-dots">
+      <div class="hero-dot active" data-idx="0"></div>
+      <div class="hero-dot" data-idx="1"></div>
+      <div class="hero-dot" data-idx="2"></div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+     СЕКЦИЯ 2 — ПРИМЕРЫ РАБОТ
+====================================================== -->
+  <section id="portfolio">
+    <div class="container">
+      <h2 class="sec-title">Галерея работ</h2>
+      <div class="swiper-outer">
+        <div class="swiper portfolioSwiper">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="slide-inner">
+                <img src="img/slide/1/2.jpeg">
+                <div class="slide-cap">Барбершоп</div>
+                <a href="#" class="btn-view">Смотреть</a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="slide-inner">
+                <img src="img/slide/2/Двухуровневая_Безымянное пространство-160.jpeg" alt="Загородный дом">
+                <div class="slide-cap">Двухуровневая квартира</div>
+                <a href="#" class="btn-view">Смотреть</a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="slide-inner">
+                <img src="img/slide/3/【Система автоэкономия】Без названия_Безымянное пространство-223.jpeg"
+                  alt="Загородный дом">
+                <div class="slide-cap">Кухня-гостинная</div>
+                <a href="#" class="btn-view">Смотреть</a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="slide-inner">
+                <img src="img/slide/4/Мастер-спальня_Мастер-спальня-358.jpeg" alt="Магазин">
+                <div class="slide-cap">Мастер-спальня</div>
+                <a href="#" class="btn-view">Смотреть</a>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="slide-inner">
+                <img src="img/slide/5/4.jpeg" alt="Комната кухни">
+                <div class="slide-cap">Офисное помещение</div>
+                <a href="#" class="btn-view">Смотреть</a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- Кнопки навигации -->
+        <div class="swiper-nav-mobile">
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+     СЕКЦИЯ 3 — УСЛУГИ
+====================================================== -->
+  <section id="services">
+    <div class="container">
+      <h2 class="sec-title">Услуги</h2>
+      <div class="srv-grid">
+        <div class="srv-card">
+          <img class="srv-icon" src="img/icon/icons8-монитор-64.png" alt="">
+          <!-- <div class="srv-icon">&#127968;</div> -->
+          <div class="srv-name">3D-визуализация интерьера</div>
+          <div class="srv-price">400 &#8381;/кв.м</div>
+        </div>
+        <div class="srv-card">
+          <img class="srv-icon" src="img/icon/icons8-палитра-64.png" alt="">
+          <div class="srv-name">3D-визуализация частично (подбор цветов и текстур)</div>
+          <div class="srv-price">200 &#8381;/кв.м</div>
+        </div>
+        <div class="srv-card">
+          <img class="srv-icon" src="img/icon/icons8-линейка-64.png" alt="">
+          <div class="srv-name">Выезд на замеры</div>
+          <div class="srv-price">3 000 &#8381;</div>
+        </div>
+        <div class="srv-card">
+          <img class="srv-icon" src="img/icon/icons8-тележка-64.png" alt="">
+          <div class="srv-name">Выезд в магазин для помощи в подборе материала</div>
+          <div class="srv-price">3 000 &#8381;</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =====================================================
+     ФУТЕР — КОНТАКТЫ
+====================================================== -->
+  <footer id="contacts">
+    <div class="container">
+      <h2 class="sec-title">Контакты</h2>
+      <div class="contacts-grid">
+
+        <!-- Колонка: Связь -->
+        <div class="contacts-col">
+          <div class="col-title">Связь</div>
+          <a href="tel:+79000000000">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.07 13.5 19.79 19.79 0 0 1 1 4.82 2 2 0 0 1 2.96 2.6h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L7.09 10.1a16 16 0 0 0 6.29 6.29l1.36-1.36a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7a2 2 0 0 1 1.74 2.14z" />
+            </svg>
+            +7 (900) 000-00-00
+          </a>
+          <a href="mailto:info@3dviz.ru">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="4" width="20" height="16" rx="2" />
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" />
+            </svg>
+            info@3dviz.ru
+          </a>
+        </div>
+
+        <!-- Колонка: Соцсети -->
+        <div class="contacts-col">
+          <div class="col-title">Соцсети</div>
+          <div class="socials">
+            <a href="#" class="soc-link" title="Telegram" aria-label="Telegram">
+              <img src="img/icon/icon-icons.svg" alt="">
+            </a>
+            <a href="#" class="soc-link" title="Max" aria-label="Max">
+              <img src="img/icon/icon-icons.svg" alt="">
+            </a>
+            <a href="#" class="soc-link" title="ВКонтакте" aria-label="ВКонтакте">
+              <img src="img/icon/icon-icons.svg" alt="">
+            </a>
+          </div>
+        </div>
+
+      </div>
+      <div class="footer-copy">2026 3D-визуализация. Все права защищены. ИНН: xxxxxxxxxxxxxxxxx</div>
+    </div>
+  </footer>
+
+  <!-- =====================================================
+     СКРИПТЫ
+====================================================== -->
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
